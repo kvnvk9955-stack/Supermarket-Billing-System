@@ -1,6 +1,6 @@
 # Supermarket Billing System
 
-A concise, modular **Supermarket Billing and Inventory Management System** built with **JavaFX**, **Event Handling**, and **MySQL JDBC** to satisfy the **Outstanding (Max. 15/15 Marks)** rubric.
+A concise, modular **Supermarket Billing and Inventory Management System** built with **JavaFX**, **Event Handling**, and **MySQL JDBC** to satisfy the **Outstanding**.
 
 ---
 
